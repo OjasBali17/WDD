@@ -1,0 +1,115 @@
+body {
+    background-color: rgb(0, 170, 255);
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+
+
+nav {
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    color: #ffcc00;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+}
+
+
+.title {
+    text-align: center;
+    font-size: 45px;
+    color: #ffcc00;
+    margin-top: 80px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 22px;
+    color: #cccccc;
+}
+
+
+.external-section {
+    background-color: rgb(218, 112, 153);
+    color: black;
+    width: 80%;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.external-section h2 {
+    color: green;
+    text-align: center;
+}
+
+.external-section p {
+    color: #444;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+.external-box {
+    background-color: lightgreen;
+    color: black;
+    padding: 20px;
+    border-left: 6px solid darkgreen;
+    margin-top: 15px;
+}
+
+
+
+button {
+    background-color: #ffcc00;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 200px;
+    height: 100%;
+    background-color: #111;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    color: #ffcc00;
+    text-align: center;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    margin-top: 10px;
+}
+
+
+
+.main-content {
+    margin-left: 240px;
+    padding: 20px;
+}
+
+
+footer {
+    background-color: #111;
+    color: #cccccc;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
